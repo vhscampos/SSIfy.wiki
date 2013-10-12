@@ -1,4 +1,4 @@
-[Requirements](Requirements)
+[Requirements](wiki/Requirements)
 
 # Overview
 SSIfy is a parameterized tool for constructing program representations. Given an input program, it can be converted to forms such as Static Single Assignment, extended-SSA, Static Single Use, and Static Single Information.
