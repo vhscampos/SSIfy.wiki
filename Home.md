@@ -23,6 +23,7 @@ After building LLVM and SSIfy, you can try it with the command:
 $ opt -mem2reg -break-crit-edges [... -instnamer] -load /path/to/SSIfy.so -ssify [-v] -set xxxx Input.bc -o Output.bc
 
 -v: verbose mode
+
 -set xxxx: determines what will be the initial points of split. To activate, one flag ought to be 1, and 0 to deactivate.
 
     1st: exit of conditionals, downwards.
