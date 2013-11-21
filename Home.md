@@ -24,7 +24,7 @@ $ opt -mem2reg -break-crit-edges [... -instnamer] -load /path/to/SSIfy.so -ssify
 
 -v: verbose mode
 
--set xxxx: determines what will be the initial points of split. To activate, one flag ought to be 1, and 0 to deactivate.
+-set xxxx: determines what will be the initial points of split. To activate, one flag ought to be 1, and 0 otherwise.
 
     1st: exit of conditionals, downwards.
 
