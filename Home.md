@@ -24,12 +24,16 @@ $ opt -mem2reg -break-crit-edges [... -instnamer] -load /path/to/SSIfy.so -ssify
 
 -set xxxx: determines what will be the initial points of split. To activate, one flag ought to be 1, and 0 otherwise.
 
-    1st: exit of conditionals, downwards.
+    1st: exit of conditionals, downwards. (e.g. range analysis, array bounds check elimination)
 
     2nd: exit of conditionals, upwards.
 
-    3rd: uses, downwards.
+    3rd: uses, downwards. (e.g. integer overflow check elimination)
 
-    4th: uses, upwards.
+    4th: uses, upwards. (e.g. class inference)
 
     Examples: -set 1010, -set 1100, -set 1111, -set 0000
+
+### Known issues
+
+SSIfy takes a long time to run when splitting live ranges in 'upwards' mode (i.e. when the 2nd or the 3rd flag is set). This is an algorithmic problem, and I plan to solve this soon.
