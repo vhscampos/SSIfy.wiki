@@ -3,6 +3,8 @@ SSIfy is a parameterized tool for constructing program representations. Given an
 
 The main motivation is to offer an all-in-one solution, which is capable of producing program representations that combine properties of different forms. That is, one can transform a program to a representation which is, loosely speaking, e-SSA and SSU at the same time.
 
+Current version: 1.0 stable.
+
 ## Implementation
 This is done as a compiler pass that works on LLVM 3.3, written in C++.
 
