@@ -3,13 +3,13 @@ SSIfy is a parameterized tool for constructing program representations. Given an
 
 The main motivation is to offer an all-in-one solution, which is capable of producing program representations that combine properties of different forms. That is, one can transform a program to a representation which is, loosely speaking, e-SSA and SSU at the same time.
 
+Current version: 1.0.
+
 ## Modes of operation
 
 SSIfy has two modes of operation: upwards and downwards. These should be selected according to the purpose of the analysis that will follow the transformation. That is, if the analysis flows information down (e.g. tainted flow analysis, range analysis), you should set the downwards mode on. Likewise, if the analysis flows information up (e.g. class inference), you should set the upwards mode on.
 
 In junction with the flow direction option, you can also specify where the live range splitting should occur. The two options are (i) in the exit of conditional branches and (ii) after uses of values.
-
-Current version: 1.0 stable.
 
 ## Implementation
 This is done as a compiler pass that works on LLVM 3.3, written in C++.
