@@ -34,6 +34,6 @@ $ opt -mem2reg -break-crit-edges [... -instnamer] -load /path/to/SSIfy.so -ssify
 
     Examples: -set 1010, -set 1100, -set 1111, -set 0000
 
-### Known issues
+## Known issues
 
 SSIfy takes a long time to run when splitting live ranges in 'upwards' mode (i.e. when the 2nd or the 3rd flag is set). This is an algorithmic problem, and I plan to solve this soon.
