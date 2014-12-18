@@ -12,7 +12,7 @@ SSIfy has two modes of operation: upwards and downwards. These should be selecte
 In junction with the flow direction option, you can also specify where the live range splitting should occur. The two options are (i) in the exit of conditional branches and (ii) after uses of values.
 
 ## Implementation
-This is done as a compiler pass that works on LLVM 3.3, written in C++.
+This is done as a compiler pass that works on LLVM 3.5, written in C++.
 
 ## Requirements
 In order to use SSIfy on LLVM bitcode programs, one _has_ to run it through the following passes first:
