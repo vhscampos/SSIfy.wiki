@@ -5,6 +5,12 @@ The main motivation is to offer an all-in-one solution, which is capable of prod
 
 Current version: 1.0.
 
+## Versions
+
+I originally developed SSIfy for LLVM 3.3. Thus, the released bundle is for this version of LLVM. However, since then, SSIfy has been updated to work in LLVM 3.5.
+
+Therefore, if you use LLVM 3.3, download the release bundle. If you use the latest LLVM version, however, just use the code present in the trunk.
+
 ## Modes of operation
 
 SSIfy has two modes of operation: upwards and downwards. These should be selected according to the purpose of the analysis that will follow the transformation. That is, if the analysis flows information down (e.g. tainted flow analysis, range analysis), you should set the downwards mode on. Likewise, if the analysis flows information up (e.g. class inference), you should set the upwards mode on.
