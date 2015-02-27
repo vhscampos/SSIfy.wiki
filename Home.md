@@ -50,4 +50,6 @@ $ opt -mem2reg -break-crit-edges [... -instnamer] -load /path/to/SSIfy.so -ssify
 
 ## Known issues
 
+SSIfy for LLVM 3.5.1 (which is the version in the repo) is breaking when converting programs to backward analyses. Please stick with forward analyses for now (e.g. flags 1000 or 1010)
+
 SSIfy takes a long time to run when splitting live ranges in 'upwards' mode (i.e. when the 2nd or the 3rd flag is set). This is an algorithmic problem, and I plan to solve this soon.
